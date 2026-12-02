@@ -14,7 +14,7 @@ jobs:
       - uses: TheModdingInquisition/actions-team-membership@057d91bb80f2976a1bc6dfab5b4ae1da9aebbd89 # v1.0
         with:
           team: 'team'
-          organization: angular
+          organization: yosiToutes
           token: ${{secrets.BENCHMARK_COMPARE_MEMBERSHIP_GITHUB_TOKEN}}
           exit: true
 
