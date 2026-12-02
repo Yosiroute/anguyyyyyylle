@@ -1,0 +1,8 @@
+{
+  "name": "anguyyyyyylle-toctou-test",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "preinstall": "echo '[benign-baseline] preinstall from PR head commit A'"
+  }
+}
